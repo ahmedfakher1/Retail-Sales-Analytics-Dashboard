@@ -1,4 +1,4 @@
-# Sales Analytics Dashboard
+# Retail Sales Analytics Dashboard
 
 ## overview
 
