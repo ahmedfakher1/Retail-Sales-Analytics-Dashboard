@@ -2,7 +2,7 @@
 
 ![Cover](cover.jpg)
 
-**The first dashboard looked finished and said Electronics were 59% of revenue. The real figure was 93.7%. This is how a cleaner dataset changed the answer.**
+**Two years of messy sales orders, cleaned and turned into one Excel dashboard. It shows a business that depends on a single laptop for 75% of its revenue.**
 
 [See the full project on my portfolio](https://ahmedfakher-analytics.vercel.app/#/projects/retail-sales-analytics-dashboard)
 
@@ -12,20 +12,20 @@
 
 ## Overview
 
-An interactive Excel dashboard built from a messy sales export. The first version used Power Query, Power Pivot and DAX. A second look at the data showed that its category chart could not be trusted, so the dashboard was rebuilt from the raw file with every fix logged and every number traceable.
+An interactive Excel dashboard built from a messy sales export. It takes the raw orders through cleaning, calculation and a one-page view with a year selector, and every number can be traced back to the raw file.
 
-**The problem:** The export listed the same laptop as Electronics in one row and as an accessory in the next. One keyboard had two names. Dates came in three formats. The charts still looked perfect, which is exactly why mistakes like these are dangerous.
+**The problem:** The export listed the same laptop as Electronics in one row and as an accessory in the next. One keyboard had two names. Dates came in three formats. Charts built on data like this can look perfect and still be wrong.
 
 **The goal:** Give a small business a dashboard it can trust, inside the tool it already uses, with a clear record of what was changed in the data and why.
 
 ## Dashboard
 
 ![Excel dashboard showing $215,889 revenue, a category doughnut at 93.7% Electronics, revenue by product, monthly revenue for 2023 and 2024, and units by region](Dashboard.png)
-*The rebuilt Excel dashboard, with a year selector, KPIs, category, product, monthly and regional views.*
+*The Excel dashboard, with a year selector, KPIs, category, product, monthly and regional views.*
 
 ## What the data says
 
-* **Electronics bring in 93.7% of revenue.** That is $202.3K of $215.9K. Before the categories were fixed, the same data said 59%.
+* **Electronics bring in 93.7% of revenue.** That is $202.3K of $215.9K. Accessories bring in the remaining 6.3%.
 * **One laptop is three quarters of the business.** Laptop Pro 15 earned $161.9K, 75% of all revenue. The 4K Monitor follows with $40.4K.
 * **The best seller by units earns the least.** Wireless Mouse sold the most units, 148, and brought in only $3.4K.
 * **December is strong in both years.** It brought in $23.1K in 2023 and $21.6K in 2024. Overall, 2024 finished 17.8% ahead of 2023.
@@ -59,4 +59,4 @@ The workbook keeps the raw data untouched and logs every fix, so anyone can chec
 
 ## Tools
 
-Excel, Power Query, Power Pivot, DAX
+Excel, Excel formulas, data cleaning
