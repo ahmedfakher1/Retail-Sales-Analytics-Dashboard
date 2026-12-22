@@ -59,4 +59,4 @@ The workbook keeps the raw data untouched and logs every fix, so anyone can chec
 
 ## Tools
 
-Excel, Excel formulas, data cleaning
+Excel, Power Query, Power Pivot, DAX
